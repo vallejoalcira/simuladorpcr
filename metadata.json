@@ -1,0 +1,6 @@
+{
+  "name": "Simulador de Cinética de PCR",
+  "description": "Simulador interactivo y pedagógico sobre la cinética y optimización de la Reacción en Cadena de la Polimerasa (PCR) para la asignatura de Biología Molecular y Biotecnología.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
